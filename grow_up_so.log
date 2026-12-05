@@ -1,0 +1,31 @@
+dataset: 1,434,908 chars, vocab=163, train=1,291,417 val=143,491
+starting from SO checkpoint, loss was ~2.02 train / 1.90 val
+step    0  train loss 2.0114  val loss 1.9210  (2s)
+step  250  train loss 1.9016  val loss 1.8038  (36s)
+step  500  train loss 1.8471  val loss 1.7575  (70s)
+step  750  train loss 1.7760  val loss 1.7020  (104s)
+step 1000  train loss 1.7391  val loss 1.6949  (143s)
+step 1250  train loss 1.7406  val loss 1.6619  (180s)
+step 1500  train loss 1.6967  val loss 1.6357  (217s)
+step 1750  train loss 1.6946  val loss 1.6330  (252s)
+step 2000  train loss 1.6328  val loss 1.6007  (289s)
+step 2250  train loss 1.6404  val loss 1.6037  (325s)
+step 2500  train loss 1.6253  val loss 1.5692  (362s)
+step 2750  train loss 1.6268  val loss 1.5707  (399s)
+step 2999  train loss 1.6070  val loss 1.5805  (434s)
+done in 434s
+
+--- grown-up samples ---
+
+['import pygame']
+import pygame Java performac 4space1,37-wrinten hows Mart Thing languages like that all beened one to the up squested. Fronts the some of the could does that can't be what emplain spect object Ilma in this garows 
+------------------------------------------------------------
+
+['def hello():']
+def hello(): That Orages if your Sames manis semit like type are idmubject) to debuggly can implement very is a first pickin thrigin threakure clauses a slow Fhy that 25.8 repurons full I'm to for the loop clause
+------------------------------------------------------------
+
+['Q: How do I sort a list in Python?']
+Q: How do I sort a list in Python?
+How do I downloat the set terminator element has with they the Bth a far outpuls informates are only the in JookEmablePut diffical. The "immulic_Fort() sharTer It need in " trasc+" On test the actual
+------------------------------------------------------------
